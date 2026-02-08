@@ -1,0 +1,116 @@
+{
+  "standards": [
+    {
+      "id": 1,
+      "code": "CCSS.MATH.4.NF.A.1",
+      "subject": "Math",
+      "grade": "4",
+      "domain": "Number and Operations - Fractions",
+      "description": "Explain why a fraction a/b is equivalent to a fraction (n × a)/(n × b) by using visual fraction models."
+    },
+    {
+      "id": 2,
+      "code": "CCSS.MATH.4.NF.A.2",
+      "subject": "Math",
+      "grade": "4",
+      "domain": "Number and Operations - Fractions",
+      "description": "Compare two fractions with different numerators and denominators."
+    },
+    {
+      "id": 3,
+      "code": "CCSS.MATH.6.RP.A.1",
+      "subject": "Math",
+      "grade": "6",
+      "domain": "Ratios and Proportional Relationships",
+      "description": "Understand the concept of a ratio and use ratio language."
+    },
+    {
+      "id": 4,
+      "code": "CCSS.MATH.6.RP.A.3",
+      "subject": "Math",
+      "grade": "6",
+      "domain": "Ratios and Proportional Relationships",
+      "description": "Use ratio and rate reasoning to solve real-world problems."
+    },
+    {
+      "id": 5,
+      "code": "CCSS.ELA-LITERACY.RL.4.2",
+      "subject": "English/ELA",
+      "grade": "4",
+      "domain": "Reading Literature",
+      "description": "Determine a theme of a story, drama, or poem from details in the text."
+    },
+    {
+      "id": 6,
+      "code": "CCSS.ELA-LITERACY.RL.4.3",
+      "subject": "English/ELA",
+      "grade": "4",
+      "domain": "Reading Literature",
+      "description": "Describe in depth a character, setting, or event in a story."
+    },
+    {
+      "id": 7,
+      "code": "CCSS.ELA-LITERACY.RL.6.2",
+      "subject": "English/ELA",
+      "grade": "6",
+      "domain": "Reading Literature",
+      "description": "Determine a theme or central idea and how it is conveyed through details."
+    },
+    {
+      "id": 8,
+      "code": "CCSS.ELA-LITERACY.W.6.1",
+      "subject": "English/ELA",
+      "grade": "6",
+      "domain": "Writing",
+      "description": "Write arguments to support claims with clear reasons and evidence."
+    },
+    {
+      "id": 9,
+      "code": "NGSS.3-LS1-1",
+      "subject": "Science",
+      "grade": "3",
+      "domain": "Life Science",
+      "description": "Develop models to describe that organisms have unique life cycles."
+    },
+    {
+      "id": 10,
+      "code": "NGSS.5-PS1-3",
+      "subject": "Science",
+      "grade": "5",
+      "domain": "Physical Science",
+      "description": "Make observations to identify materials based on their properties."
+    },
+    {
+      "id": 11,
+      "code": "NGSS.MS-PS1-1",
+      "subject": "Science",
+      "grade": "6",
+      "domain": "Physical Science",
+      "description": "Develop models to describe atomic composition of simple molecules."
+    },
+    {
+      "id": 12,
+      "code": "NGSS.HS-PS1-1",
+      "subject": "Science",
+      "grade": "9",
+      "domain": "Physical Science",
+      "description": "Use the periodic table to predict relative properties of elements."
+    },
+    {
+      "id": 13,
+      "code": "NGSS.HS-LS1-1",
+      "subject": "Science",
+      "grade": "9",
+      "domain": "Life Science",
+      "description": "Construct explanation for how DNA structure determines protein structure."
+    },
+    {
+      "id": 14,
+      "code": "CCSS.MATH.3.OA.A.3",
+      "subject": "Math",
+      "grade": "3",
+      "domain": "Operations and Algebraic Thinking",
+      "description": "Use multiplication and division within 100 to solve word problems."
+    }
+  ]
+}

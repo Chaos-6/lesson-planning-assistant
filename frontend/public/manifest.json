@@ -1,0 +1,17 @@
+# Create manifest.json
+cat > public/manifest.json << 'EOF'
+{
+  "short_name": "LPA",
+  "name": "Lesson Planning Assistant",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#667eea",
+  "background_color": "#ffffff"
+}
+EOF
+
+# Create robots.txt
+cat > public/robots.txt << 'EOF'
+User-agent: *
+Disallow:
+EOF
