@@ -115,6 +115,21 @@ def get_template_prompt_addition(template_name: str):
 # CLAUDE API INTEGRATION
 # ============================================
 
+# Static system prompt shared by every lesson-generation request. Kept free
+# of any per-request values (grade, subject, duration, etc.) so it forms a
+# stable prefix that Anthropic can cache — see the cache_control marker on
+# the `system` block in generate_lesson_with_claude(). The per-request
+# prompt built by build_lesson_prompt() is NOT cached, since its content
+# differs on every call.
+SYSTEM_PROMPT = """You are an expert curriculum designer and instructional coach with over a decade of classroom teaching experience across multiple grade levels and subjects. You create complete, standards-aligned, developmentally appropriate lesson plans that classroom teachers can use immediately with minimal modification.
+
+When writing lesson plans:
+- Follow the exact output format and section headers specified in the user's request.
+- Ensure all time allocations sum exactly to the total lesson duration provided.
+- Make differentiation strategies specific and actionable, not generic placeholders.
+- Assume only realistic, typical classroom materials and resources are available.
+- Write in a clear, professional tone appropriate for sharing with fellow educators or administrators."""
+
 def build_lesson_prompt(context: dict) -> str:
     """Build the prompt for Claude API"""
     standard = get_standard_by_code(context['standard_code'])
@@ -222,6 +237,13 @@ async def generate_lesson_with_claude(lesson_context: dict) -> dict:
                     model=model,
                     max_tokens=4000,
                     temperature=0.7,
+                    system=[
+                        {
+                            "type": "text",
+                            "text": SYSTEM_PROMPT,
+                            "cache_control": {"type": "ephemeral"},
+                        }
+                    ],
                     messages=[{"role": "user", "content": prompt}]
                 )
                 
